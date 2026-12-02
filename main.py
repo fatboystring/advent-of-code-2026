@@ -5,6 +5,7 @@ import importlib
 
 SOLUTIONS: dict[int, str] = {
     1: "solutions.day_1.solution",
+    2: "solutions.day_2.solution",
 }
 
 
